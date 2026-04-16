@@ -1,2 +1,16 @@
-# todo-list-julya
-Sistema de gerenciamento de tarefas pessoais - HTML, CSS e JavaScript
+# 📝 Todo List - JULYANA
+
+Projeto de lista de tarefas para organização pessoal.
+
+## 🚀 Tecnologias
+- HTML
+- CSS
+- JavaScript
+
+## 📌 Funcionalidades
+- Adicionar tarefas
+- Listar tarefas
+- Remover tarefas
+
+## 👩‍💻 Autor
+jULYANA
